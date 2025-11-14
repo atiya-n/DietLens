@@ -1,4 +1,25 @@
-<!DOCTYPE html>
+{% extends "base.html" %}
+
+{% block title %} Reset {% endblock %}
+
+
+{% block content %}
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{form.as_p}}
+    <button type="submit">Reset</button>
+</form>
+
+{% endblock %}
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -14,4 +35,4 @@
         <button type="submit">submit</button>
     </form> 
 </body>
-</html>
+</html> -->

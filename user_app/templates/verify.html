@@ -1,4 +1,23 @@
-<!DOCTYPE html>
+{% extends "base.html" %}
+
+{% block title %} Verify {% endblock %}
+
+
+{% block content %}
+
+<form action="" method="post">
+    {% csrf_token %}
+    {{form}}
+    <button type="submit">Verify</button>
+</form>
+
+{% endblock %}
+
+
+
+
+
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -17,4 +36,4 @@
         
     </form>
 </body>
-</html>
+</html> -->

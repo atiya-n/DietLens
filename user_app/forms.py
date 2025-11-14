@@ -10,6 +10,36 @@ class UserregisterForm(forms.ModelForm):
 
         fields = ["username", "password", "email", "mobile_number"]
 
+        # widgets is a dictionary while fields is a list
+        widgets = {
+
+            "username":forms.TextInput(attrs={
+                
+                "class" : "form-control",
+                "placeholder" : "Enter username"
+            }),
+
+            "password":forms.PasswordInput(attrs={
+
+                "class" : "form-control",
+                "placeholder" : "Enter password"
+            }),
+
+            "email":forms.EmailInput(attrs={
+
+                "class" : "form-control",
+                "placeholder" : "Enter email"
+            }),
+
+            "mobile_number":forms.TextInput(attrs={
+
+                "class" : "form-control",
+                "placeholder" : "Enter number"
+            }),
+
+
+        }
+
 
 
 class Forgotemailform(forms.Form):
@@ -20,7 +50,7 @@ class Forgotemailform(forms.Form):
 class OtpVerifyform(forms.Form):
 
     otp = forms.CharField(max_length=10)
-    
+
 
 class ResetPasswordform(forms.Form):
 
@@ -28,5 +58,5 @@ class ResetPasswordform(forms.Form):
 
     confirm_password = forms.CharField(max_length=20)
 
-    
+
 

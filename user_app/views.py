@@ -135,7 +135,11 @@ class ForgotPasswordView(View):
 
             print("done")
 
-        return render(request,"forgot.html")    
+            return redirect("verify")   
+
+        form = Forgotemailform() 
+        
+        return render(request,"forgot.html",{"form":form})
     
 
 class OtpVerifyView(View):
