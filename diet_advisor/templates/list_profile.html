@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %} Login {% endblock %}
+
+{% block content %}
+
+<p>Name: {{ list_profile.user.username }}</p>
+<p>Age: {{ list_profile.age }}</p>
+<p>Gender: {{ list_profile.gender }}</p>
+<p>Height: {{ list_profile.height }}</p>
+<p>Weight: {{ list_profile.weight }}</p>
+<p>BMI: {{ list_profile.bmi }}</p>
+<p>BMR: {{ list_profile.bmr }}</p>
+<p>Activity Level: {{ list_profile.activity_field }}</p>
+<p>Calories Required: {{ list_profile.calories_needed }}</p>
+
+{% endblock %}

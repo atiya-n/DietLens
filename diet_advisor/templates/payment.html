@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Upgrade to Premium - ₹{{ amount }}</h2>
+
+<form action="{% url 'success' %}" method="POST">
+    {% csrf_token %}
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"
+            data-key="{{ key_id }}"
+            data-amount="{{ order.amount }}"
+            data-currency="INR"
+            data-order_id="{{ order.order.id }}"
+            data-buttontext="Pay Now"
+            data-name="Diet Advisor Premium"
+            data-description="Unlock Premium Features"
+            data-theme.color="#F37254">
+    </script>
+
+    <input type="hidden" value="{{ order.id }}" name="razorpay_order_id">
+</form>
+premium payment html
+</body>
+</html>
